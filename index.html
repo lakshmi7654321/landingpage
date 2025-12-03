@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SuperLearn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">
+        <img src="./edu logo.jpg" alt="EduLearn Logo">
+        <h1>SuperLearn</h1>
+      </div>
+
+      <!-- Desktop Menu -->
+      <ul class="nav-menu">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Buttons -->
+      <div class="auth-buttons">
+        <button type="button" class="btn signin">SIGN IN</button>
+        <button type="button" class="btn login">LOGIN</button>
+      </div>
+      
+
+      <!-- Mobile Toggle -->
+      <button class="menu-toggle">☰</button>
+    </nav>
+ <!--home section-->
+    <section class="hero" id="hero">
+        <div>
+         
+            <h1>Why Choose Us?</h1>
+            <p>
+                Whether you’re looking to upgrade your skills, switch careers, 
+                or pursue a passion, we provide the right resources to help you 
+                achieve your goals.
+            </p>
+
+            <button onclick="window.location.href='courses.html'">Get Started</button>
+        </div>
+    </section>
+
+
+ <!-- Courses Section -->
+  <section class="courses" id="courses">
+    <h2>Popular Courses</h2>
+    <div class="course-grid">
+      <div class="course">
+        <img src="./web deveplement.jpeg" alt="Web Development">
+        <h3>Web Development</h3>
+        <p>Learn HTML, CSS, JavaScript and build modern websites.</p>
+        <span>$49.99</span><BR>
+           <button type="button" >BUY NOW</button>
+      </div>
+      <div class="course">
+        <img src="./data science.jpg" alt="Data Science">
+        <h3>Data Science</h3>
+        <p>Master Python, Machine Learning, and Data Analysis.</p>
+        <span>$59.99</span><BR>
+        <button type="button">BUY NOW</button>
+      </div>
+      <div class="course">
+        <img src="./digi marketing.jpg" alt="Digital Marketing">
+        <h3>Digital Marketing</h3>
+        <p>SEO, Social Media, and Content Strategy for growth.</p>
+        <span>$39.99</span><BR>
+        <button type="button">BUY NOW</button>
+      </div>
+      <div class="course">
+        <img src="./python.jpeg" alt="Python">
+        <h3>Python</h3>
+        <p>Python,Machine Learning and Build creative projects.</p>
+        <span>$59.99</span><BR>
+        <button type="button">BUY NOW</button>
+      </div>
+      <div class="course">
+        <img src="./java.jpeg" alt="Java">
+        <h3>Java</h3>
+        <p>Python,Machine Learning and Build creative projects.</p>
+        <span>$69.99</span><BR>
+        <button type="button">BUY NOW</button>
+      </div>
+       <div class="course">
+        <img src="./ai.jpeg" alt="Artifical intelligence">
+        <h3>Artifical intelligence</h3>
+        <p>AI,Machine Learning,Robotics.</p>
+        <span>$39.99</span><BR>
+        <button type="button">BUY NOW</button>
+      </div>
+
+    </div>
+  </section>
+<section class="testimonials" id="testimonials">
+    <h2>What Our Students Say</h2>
+
+    <!-- Arrows -->
+    <button class="arrow left" onclick="scrollTestimonials(-1)">&#10094;</button>
+    <button class="arrow right" onclick="scrollTestimonials(1)">&#10095;</button>
+
+    <div class="testimonial-container" id="testimonialContainer">
+      <div class="testimonial">
+        <img src="./student background.jpeg" alt="Students" width="100%">
+        <p>"SuperLearn helped me get my first job as a web developer!"</p>
+        <cite>- Priya</cite>
+      </div>
+
+      <div class="testimonial">
+        <img src="./stud1.jpeg" alt="Students" width="100%">
+        <p>"The Data Science course was practical and easy to follow."</p>
+        <cite>- Rahul</cite>
+      </div>
+
+      <div class="testimonial">
+        <img src="./stud2.jpeg" alt="Students" width="100%">
+        <p>"Digital marketing courses were very useful for socializing."</p>
+        <cite>- Anitha</cite>
+      </div>
+
+       <div class="testimonial">
+        <img src="./stud 4.jpeg" alt="Students" width="100%">
+        <p>"Web development courses were very easy to create website on my own.""</p>
+        <cite>- Ajay</cite>
+      </div>
+    </div>
+  </section>
+
+   <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <form class="grid">
+      <h2>Contact Us</h2>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+
+
+
+  <!-- Footer -->
+ <footer>
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>About Us</h3>
+      <p>SuperLearn is an online platform to master new skills and achieve your goals.</p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#Home">Home</a></li>
+        <li><a href="#Courses">Courses</a></li>
+        <li><a href="#Testimonials">Testimonials</a></li>
+        <li><a href="#Contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Contact</h3>
+      <p>Email: <br>support@superlearn.com</p>
+      <p>Phone No: <br>+91 98765 43210</p>
+      <p>Linkedin: <br>https://www.linkedin.com/in/superlearn-k-/</p>
+    </div>
+  </div>
+  <p class="footer-bottom">&copy; 2025 EduLearn. All rights reserved.</p>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

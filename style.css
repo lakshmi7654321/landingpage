@@ -1,0 +1,502 @@
+/* ====== Common Styles ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Verdana, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  color: #ab0101;
+  background: white;
+}
+  
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ====== Navbar ====== */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 5%;
+  position: relative;
+  z-index: 1000;
+
+  
+  
+}
+
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 26px;
+  color: white;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 70px;
+  margin-right: 10px;
+}
+
+.navbar h1 {
+  color: rgb(31, 19, 26);
+  font-size: 30px;
+}
+
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-menu li a {
+  color: rgb(33, 30, 32);;
+  font-weight: bold;
+  padding: 1rem;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.nav-menu li a:hover {
+  transform: scale(1.05);
+  color:grey;
+}
+
+
+.auth-buttons .btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  background-color:rgb(25, 32, 27);;
+  color: white;
+}
+
+.auth-buttons .btn:hover {
+  color:green;
+}
+h2{
+  font-size: 60px;
+  color:rgb(73, 59, 59);
+  text-align: center;
+  padding-right: 100px;
+  
+}
+
+footer {
+  
+  color: black;
+  padding: 40px 20px;
+  text-align: center;
+  font-weight: bold;;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.footer-container > div {
+  padding: 0 20px;
+  border-right: 1px solid #444;
+}
+
+.footer-container > div:last-child {
+  border-right: none;
+}
+
+.footer-container h3 {
+  margin-bottom: 15px;
+  color: black;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin: 8px 0;
+}
+
+.footer-links a {
+  color: black;
+  text-decoration: none;
+  text-align: center;
+}
+
+.footer-links a:hover {
+  color: green;
+}
+
+.footer-bottom {
+  border-top: 1px solid #444;
+  padding-top: 15px;
+  font-size: 14px;
+  color: black;
+}
+
+@media only screen and (min-width:600px){
+  body{
+    background-color: none;
+  }
+}
+
+@media (max-width: 600px) {
+  
+  .menu-toggle {
+    display: block;
+    order: -1; 
+    color:black;
+  }
+
+   .hide-text {
+    visibility: hidden;
+  
+   }
+
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background:white;
+    padding: 10px 0;
+    border-radius: 0 0 8px 8px;
+    z-index: 999;
+  }
+
+  .nav-menu.show {
+    display: flex;
+  }
+
+  .nav-menu li {
+    margin: 10px 0;
+    text-align: center;
+  
+  }
+
+  .nav-menu a {
+    display: block;
+    padding: 10px;
+    color:red;
+    font-weight: bold;
+  }
+
+  .auth-buttons {
+    display: none;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+
+  .navbar {
+    flex-wrap: wrap;
+     
+  }
+}
+
+/* ====== Hero Section ====== */
+.hero {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 60;
+  margin-top:0;
+  background:url(./lap.jpeg)no-repeat center center/cover;
+  
+}
+
+.img{
+  width: 5px;
+  height:10px;
+}
+
+
+.hero h1 {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color:white;
+}
+
+.hero button {
+  padding: 10px 20px;
+  font-size: 18px;
+  border: none;
+  background: green;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.hero button:hover {
+  background: red;
+}
+
+/* ====== Courses Section ====== */
+.courses {
+  text-align: center;
+  padding: 2rem;
+
+}
+
+
+.courses h2 {
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: black;
+  text-align: center;
+  padding-right:20px ;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  column-gap: 50px;
+  row-gap: 30px;
+  padding: 20px 10px 10px 10px;
+  justify-content: center;
+}
+
+.course {
+  background: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.course button{
+  color:black;
+  background-color:green;
+  width:80px;
+  height:30px;
+}
+.course 
+button:hover{
+  color:#ab0101;
+
+}
+
+.course:hover {
+  transform: translateY(-5px);
+  color:red;
+}
+
+.course img {
+  width: 100%;
+  height: 200px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.course h3 {
+  font-size: 30px;
+  margin-bottom: 10px;
+  color:black;
+}
+
+.course p {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.course span {
+  font-weight: bold;
+  color: #f39c12;
+}
+
+/* Testimonials Section */
+.testimonials {
+  text-align: center;
+  padding: 50px;
+  background: #f9f9f9;
+  position: relative;
+  overflow: hidden;
+}
+
+.testimonials h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: black;
+  padding-right: 20px;
+}
+
+/* Testimonial cards container */
+.testimonial-container {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 20px;
+  padding: 10px;
+}
+
+.testimonial {
+  flex: 0 0 300px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.testimonial img {
+  border-radius: 8px;
+  margin-bottom: 15px;
+  height: 200px;
+
+}
+
+.testimonial p {
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.testimonial cite {
+  display: block;
+  font-weight: bold;
+  color: #555;
+}
+
+/* Arrow buttons */
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: green;
+  color: white;
+  border: none;
+  font-size: 30px;
+  cursor: pointer;
+  padding: 10px 15px;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.arrow.left {
+  left: 20px;
+}
+
+.arrow.right {
+  right: 20px;
+}
+
+.arrow:hover {
+  background: #15406c;
+}
+
+
+/*-====== Contact Section ====== */
+.contact {
+  padding: 80px 10%;
+  text-align: center;
+  color: #fff;
+  background: url('./contact 2.jpeg') no-repeat center center/cover;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh; /* full screen height */
+}
+
+/* Contact Box */
+.contact-box {
+  max-width: 600px;
+  width: 100%;
+  margin: auto;
+  background: black; /* semi-transparent overlay */
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(41, 138, 213, 0.6);
+  text-align: left; /* align form labels left */
+}
+
+/* Heading */
+.contact h2 {
+  margin-bottom: 50px;
+  font-size: 60px;
+  font-weight: bold;
+  text-align:center;
+  padding-right: 20px;
+  color: black; /* gold accent */
+}
+
+/* Form */
+.contact form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px; /* spacing between inputs */
+  text-align: right;
+}
+
+/* Inputs & Textarea */
+.contact input,
+.contact textarea {
+  padding: 30px;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  width: 100%; /* full width */
+  font-size: 24px;
+  box-sizing: border-box;
+}
+
+/* Textarea resize */
+.contact textarea {
+  resize: none;
+  height: 120px;
+}
+
+/* Button */
+.contact button {
+  padding: 14px;
+  background: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.2s;
+}
+
+.contact button:hover {
+  background: red;
+  transform: scale(1.05);
+}
+
+
+
+
+  
+
